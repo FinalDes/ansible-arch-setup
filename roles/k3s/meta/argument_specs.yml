@@ -1,0 +1,37 @@
+---
+argument_specs:
+  main:
+    short_description: "Install and configure lightweight Kubernetes (K3s) server or agent"
+    description:
+      - "Downloads the K3s binary matching the system architecture, configures environment variables, and sets up a systemd service."
+    options:
+      k3s_version:
+        description: "Specific K3s version to install (e.g., v1.28.5+k3s1). Leave empty to use the stable channel."
+        type: "str"
+        required: false
+        default: ""
+      k3s_url:
+        description: "URL of the K3s server to join when acting as an agent. Leave empty to install as a server."
+        type: "str"
+        required: false
+        default: ""
+      k3s_token:
+        description: "Shared cluster token required when joining an existing K3s cluster as an agent."
+        type: "str"
+        required: false
+        default: ""
+      k3s_exec_args:
+        description: "Additional command line arguments passed to the K3s service execution (e.g., '--disable=traefik')."
+        type: "str"
+        required: false
+        default: ""
+      k3s_bin_dir:
+        description: "Directory path where the K3s binary will be installed."
+        type: "str"
+        required: false
+        default: "/usr/local/bin"
+      k3s_systemd_dir:
+        description: "Directory path where systemd service and environment configuration files will be stored."
+        type: "str"
+        required: false
+        default: "/etc/systemd/system"

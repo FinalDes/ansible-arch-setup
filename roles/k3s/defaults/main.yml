@@ -1,0 +1,13 @@
+---
+# Leave empty to download the latest stable release channel
+k3s_version: ""
+
+# Define K3S_URL if this node should join an existing cluster as an agent (leave empty for server)
+k3s_url: ""
+k3s_token: ""
+
+# Additional execution arguments for k3s (e.g., "--disable=traefik")
+k3s_exec_args: ""
+
+k3s_bin_dir: "/usr/local/bin"
+k3s_systemd_dir: "/etc/systemd/system"
