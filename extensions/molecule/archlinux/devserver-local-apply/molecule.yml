@@ -42,7 +42,7 @@ ansible:
     # verify: verify.yml
 
 scenario:
-  name: devserver-local-apply
+  name: archlinux/devserver-local-apply
   test_sequence:
     - dependency
     # - cleanup

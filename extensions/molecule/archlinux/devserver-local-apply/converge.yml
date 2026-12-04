@@ -16,7 +16,7 @@
           - "!min"
           - "user"
           - "env"
-          # - "distribution"
+          - "distribution"
     - name: Configure sudoers
       community.general.sudoers:
         name: 99_ansible
