@@ -29,5 +29,6 @@
       - helix
       - just
       - tree
+      - wget
     state: latest
   become: true

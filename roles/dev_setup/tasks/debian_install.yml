@@ -24,6 +24,7 @@
       - glow
       - just
       - tree
+      - wget
     state: present
     update_cache: true
   become: true

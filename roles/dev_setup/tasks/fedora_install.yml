@@ -38,4 +38,5 @@
       - glow
       - just
       - tree
+      - wget
     state: present
