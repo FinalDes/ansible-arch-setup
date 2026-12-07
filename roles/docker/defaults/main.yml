@@ -2,3 +2,9 @@
 # defaults file for docker
 docker_add_user_to_group: true
 docker_release_channel: "stable"
+docker_daemon_config:
+  log-driver: json-file
+  log-opts:
+    max-size: "50m"
+    max-file: "5"
+  live-restore: true

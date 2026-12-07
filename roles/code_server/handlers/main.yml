@@ -1,6 +1,6 @@
 ---
 - name: Start code-server
-  ansible.builtin.systemd:
+  ansible.builtin.systemd_service:
     name: code-server@ansible
     enabled: true
     state: started
