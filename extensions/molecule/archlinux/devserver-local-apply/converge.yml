@@ -33,6 +33,8 @@
       yay_pre_compile: true
     - name: Setup Dev Server
       role: finaldes.arch_setup.dev_setup
+      dev_setup_install_stow: "{{ lookup('env', 'dev_setup_install_stow', default='false')|bool }}"
+      dev_setup_install_chezmoi: "{{ lookup('env', 'dev_setup_install_chezmoi', default='false')|bool }}"
     - name: Setup zsh
       role: finaldes.arch_setup.zsh
       zsh_install_p10k_font: false
